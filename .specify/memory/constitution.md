@@ -1,55 +1,75 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+Version change: None (initial creation) -> 1.0.0
+Modified principles:
+  - Added "Spec-driven and Reproducible Development"
+  - Added "Technical Accuracy"
+  - Added "Clarity for Developers and Students"
+  - Added "Grounded AI Responses"
+  - Added "Complete, Runnable, and Documented Code"
+  - Added "Alignment with Official SDK Documentation"
+Added sections:
+  - Key Standards, Tooling, and Project Constraints
+  - Project Success Criteria
+Removed sections: None
+Templates requiring updates:
+  - .specify/templates/plan-template.md: ⚠ pending
+  - .specify/templates/spec-template.md: ⚠ pending
+  - .specify/templates/tasks-template.md: ⚠ pending
+  - .specify/templates/commands/*.md: ⚠ pending
+Follow-up TODOs: None
+-->
+# AI-Driven Technical Book with Embedded RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-driven and Reproducible Development
+All development must adhere to the principles of Spec-Driven Development (SDD) to ensure clarity, consistency, and reproducibility. The project structure and workflows must facilitate independent verification and easy replication of results.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Technical Accuracy
+All generated content, code, and configurations must be technically accurate and verifiable. There shall be no hallucinated APIs, configurations, or explanations. Rely strictly on official documentation and established best practices.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clarity for Developers and Students
+The technical book and its associated codebase must be clear, concise, and easy to understand for both experienced developers and students. Explanations should be comprehensive, code well-documented, and the overall learning curve minimized.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Grounded AI Responses
+All AI-generated responses within the embedded RAG chatbot must be strictly grounded in the indexed content of the technical book. Answers must be context-bound and avoid speculative or external information. Selected-text Q&A must exclusively use user-highlighted text.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Complete, Runnable, and Documented Code
+All code included in the project must be complete, runnable, and thoroughly documented. This includes inline comments, docstrings, and clear examples to facilitate understanding and maintenance.
 
-### [PRINCIPLE_6_NAME]
+### VI. Alignment with Official SDK Documentation
+All explanations and code examples related to SDKs (e.g., OpenAI, ChatKit) must align with their official documentation. Any deviations or specific implementations must be clearly justified and explained.
 
+## Key Standards, Tooling, and Project Constraints
 
-[PRINCIPLE__DESCRIPTION]
+### Key Standards:
+*   The book is to be written using Docusaurus and Spec-Kit Plus.
+*   AI-assisted development will be primarily conducted via Claude Code.
+*   All explanations must align with official SDK documentation.
+*   RAG answers must rely strictly on indexed book content.
+*   Selected-text Q&A must use only user-highlighted text.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Tooling Constraints:
+*   Deployment: GitHub Pages
+*   Backend: FastAPI
+*   LLM: OpenAI Agents / ChatKit SDK
+*   Vector DB: Qdrant Cloud (Free Tier)
+*   Relational DB: Neon Serverless Postgres
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Project Constraints:
+*   Only free-tier services are to be utilized.
+*   The GitHub repository must remain clean, well-organized, and reproducible.
+*   The embedded chatbot must be fully functional within the published book.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Project Success Criteria
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+*   The technical book successfully builds and deploys to GitHub Pages.
+*   The embedded RAG chatbot provides accurate and context-bound answers based on the book's content.
+*   The entire project is reproducible and extensible, allowing for easy setup and future enhancements.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution serves as the foundational document for the project, superseding all other practices. Amendments require thorough documentation, approval, and a clear migration plan. Compliance with these principles must be verified during all pull requests and code reviews. Architectural decisions of significant impact must be documented via Architectural Decision Records (ADRs).
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-18 | **Last Amended**: 2025-12-18
