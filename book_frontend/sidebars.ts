@@ -35,6 +35,33 @@ const sidebars: SidebarsConfig = {
         'module1-ros2-fundamentals/ch2-ai-agents-urdf'
       ],
     },
+    {
+      type: 'category',
+      label: 'Module 2: The Digital Twin (Gazebo & Unity)',
+      items: [
+        'module2-digital-twin/index',
+        'module2-digital-twin/ch1-gazebo-digital-twin',
+        'module2-digital-twin/ch2-unity-sensor-simulation'
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Module 3: The AI-Robot Brain (NVIDIA Isaac™)',
+      items: [
+        'module3-ai-robot-brain/index',
+        'module3-ai-robot-brain/ch1-isaac-sim-synthetic-perception',
+        'module3-ai-robot-brain/ch2-isaac-ros-vslam-navigation'
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Module 4: Vision-Language-Action (VLA)',
+      items: [
+        'module4-vision-language-action/index',
+        'module4-vision-language-action/ch1-voice-to-action-whisper',
+        'module4-vision-language-action/ch2-cognitive-planning-capstone'
+      ],
+    },
   ],
 
   // But you can create a sidebar manually
